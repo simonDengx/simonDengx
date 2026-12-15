@@ -1,3 +1,5 @@
+![Simon - AI Tools & Automation](banner.svg)
+
 # Hi, I'm Simon
 
 AI 工具与自动化开发者，喜欢把重复、繁琐的事情做成能自己跑的工具。
